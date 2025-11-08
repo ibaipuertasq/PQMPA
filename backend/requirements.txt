@@ -1,0 +1,11 @@
+# Main dependencies
+fastapi>=0.115.0
+uvicorn[standard]>=0.32.0
+pydantic-ai>=0.0.14
+pydantic-settings>=2.6.0
+python-dotenv>=1.0.1
+loguru>=0.7.2
+anthropic>=0.39.0
+
+# Additional dependencies for health checks
+requests>=2.31.0
